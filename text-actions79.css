@@ -1,0 +1,39 @@
+                                                                      
+                                                                                  
+@layer yuukaTextControls79 {
+  :root { --yd79-link:#315e8b; --yd79-link-hover:#164c82; --yd79-focus:#386fa5; }
+  :root[data-theme=night] { --yd79-link:#b4d8f6; --yd79-link-hover:#eef6ff; --yd79-focus:#a3d8ff; }
+  :root :is(button.auth77-link,button.author-link,button.mention56,button.comment-reply53,.site-footer .footer-links button,.site-footer .footer-links a) {
+    background:transparent!important;
+    border-color:transparent!important;
+    box-shadow:none!important;
+    filter:none!important;
+    text-shadow:none!important;
+    transform:none!important;
+    color:var(--yd79-link)!important;
+    text-decoration:none!important;
+    transition:color .18s ease,text-decoration-color .18s ease!important;
+  }
+  :root :is(button.auth77-link,button.author-link,button.mention56,button.comment-reply53,.site-footer .footer-links button,.site-footer .footer-links a)::before,
+  :root :is(button.auth77-link,button.author-link,button.mention56,button.comment-reply53,.site-footer .footer-links button,.site-footer .footer-links a)::after {
+    content:none!important;display:none!important;background:none!important;box-shadow:none!important;
+  }
+  :root :is(button.auth77-link,button.author-link,button.mention56,button.comment-reply53,.site-footer .footer-links button,.site-footer .footer-links a):hover:not(:disabled),
+  :root :is(button.auth77-link,button.author-link,button.mention56,button.comment-reply53,.site-footer .footer-links button,.site-footer .footer-links a):focus-visible {
+    color:var(--yd79-link-hover)!important;
+    text-decoration:underline!important;text-underline-offset:3px!important;
+  }
+  :root :is(button.auth77-link,button.author-link,button.mention56,button.comment-reply53,.site-footer .footer-links button,.site-footer .footer-links a):focus-visible {
+    outline:2px solid var(--yd79-focus)!important;outline-offset:3px!important;
+  }
+  :root .auth77 button.auth77-link { border:0!important; padding:4px 0!important; min-height:28px!important; width:auto!important; max-width:100%!important; border-radius:3px!important; text-align:left!important; white-space:normal!important; }
+  :root .auth77 .auth77-links { display:grid!important;grid-template-columns:1fr!important;gap:4px!important;justify-items:start!important; }
+  :root .auth77 button.auth77-link:disabled { opacity:.58!important;cursor:default!important; }
+  :root button.author-link:disabled { opacity:1!important;cursor:default!important; }
+  :root button.mention56 { display:inline!important;border:0!important; }
+  :root button.author-link { border:0!important; }
+  :root .auth77 .auth77-submit:disabled { cursor:not-allowed!important; }
+  @media (prefers-reduced-motion:reduce) {
+    :root :is(button.auth77-link,button.author-link,button.mention56,button.comment-reply53,.site-footer .footer-links button,.site-footer .footer-links a) { transition:none!important; }
+  }
+}

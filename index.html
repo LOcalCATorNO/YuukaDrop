@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ru" data-build="drop82">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#16151e">
+<meta name="description" content="ЮкаДроп — предложка и сообщество YuukaSan_. Видео, творчество, игры и идеи для стримов.">
+<link rel="icon" type="image/webp" href="./yuuka-bot.webp">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: blob: data:; connect-src 'self' https://challenges.cloudflare.com https://api.yuukadrop.me wss://api.yuukadrop.me https://*.supabase.co wss://*.supabase.co https://www.googleapis.com https://www.youtube.com https://7tv.io https://api.7tv.app https://cdn.jsdelivr.net; object-src 'none'; base-uri 'none'; form-action 'self'; frame-src https://challenges.cloudflare.com; worker-src 'self' blob:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>ЮкаДроп — предложки YuukaSan_</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&amp;family=Golos+Text:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="./style.css?v=drop60">
+<script type="module" src="./app.js?v=drop81"></script>
+<link rel="stylesheet" href="./liquid-glass.css?v=drop60">
+<link rel="stylesheet" href="./cinema.css?v=drop66">
+<script defer src="./gsap.min.js?v=drop60"></script>
+<link rel="stylesheet" href="./hover.min.css?v=drop60">
+<link rel="stylesheet" href="./animate.min.css?v=drop60">
+<link rel="stylesheet" href="./magic.min.css?v=drop60">
+<link rel="stylesheet" href="./three-dots.min.css?v=drop60">
+<link rel="stylesheet" href="./glass.css?v=drop82">
+<script type="module" src="./cinema.js?v=drop76"></script>
+<link rel="stylesheet" href="./night73.css?v=drop75">
+<link rel="stylesheet" href="./card-shape76.css?v=drop76">
+<link rel="stylesheet" href="./auth77.css?v=drop78">
+<link rel="stylesheet" href="./text-actions79.css?v=drop79">
+</head>
+<body><div class="app-ambient" aria-hidden="true"><div class="ambient-base"></div><div class="ambient-scroll"></div><div class="sky-ribbon"></div><div class="sky-wing sky-wing-left"></div><div class="sky-wing sky-wing-right"></div></div><svg class="glass-filter-defs" aria-hidden="true" focusable="false" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+  <filter id="liquid-glass-filter" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+    <feTurbulence
+      type="fractalNoise"
+      baseFrequency="0.008"
+      numOctaves="2"
+      seed="7"
+      result="noise"
+    >
+      
+    </feTurbulence>
+    <feDisplacementMap
+      in="SourceGraphic"
+      in2="noise"
+      scale="12"
+      xChannelSelector="R"
+      yChannelSelector="G"
+    />
+  </filter>
+</svg>
+
+<svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="yuuka-mark" viewBox="0 0 32 32"><path d="M16 3v16m-6-6 6 6 6-6M5 19v6a3 3 0 0 0 3 3h16a3 3 0 0 0 3-3v-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="icon-game" viewBox="0 0 24 24"><path d="M8 7h8c3 0 4 2 5 6l.5 3a2.5 2.5 0 0 1-4 2l-3-3h-5l-3 3a2.5 2.5 0 0 1-4-2l.5-3C4 9 5 7 8 7Z"/><path d="M7 10v4m-2-2h4m7-1h.01m3 2h.01"/></symbol>
+  <symbol id="nav-game" viewBox="0 0 48 48"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M13 11H35C41 11 43 18 45 30C47 39 40 41 35 35L30 29H18L13 35C8 41 1 39 3 30C5 18 7 11 13 11Z M11.6 17a1.4 1.4 0 0 1 2.8 0v2.6H17a1.4 1.4 0 0 1 0 2.8h-2.6V25a1.4 1.4 0 0 1-2.8 0v-2.6H9a1.4 1.4 0 0 1 0-2.8h2.6Z M36 17a2 2 0 1 0-4 0a2 2 0 1 0 4 0Z M41 22a2 2 0 1 0-4 0a2 2 0 1 0 4 0Z M31 22a2 2 0 1 0-4 0a2 2 0 1 0 4 0Z M36 27a2 2 0 1 0-4 0a2 2 0 1 0 4 0Z M22 15h4a1 1 0 0 1 0 2h-4a1 1 0 0 1 0-2Z"/></symbol>
+  <symbol id="icon-fanart" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m3 17 5-5 4 4 4-5 5 6"/></symbol>
+  <symbol id="nav-fanart" viewBox="0 0 24 24"><path d="M12 2.8C5.7 2.8 2 7 2 12.4c0 5.3 4.7 9 10.1 9 2.7 0 3.2-1.8 1.8-3.5-1.1-1.5-.3-3 1.8-3h2.5c4.2 0 4.7-5 2.5-8.3C19 4 15.5 2.8 12 2.8Z M5.4 8.5a1.6 1.6 0 1 0 3.2 0 1.6 1.6 0 1 0-3.2 0Z M10.4 6.2a1.6 1.6 0 1 0 3.2 0 1.6 1.6 0 1 0-3.2 0Z M15.4 8.4a1.6 1.6 0 1 0 3.2 0 1.6 1.6 0 1 0-3.2 0Z M4 13.8a1.6 1.6 0 1 0 3.2 0 1.6 1.6 0 1 0-3.2 0Z" fill="currentColor" fill-rule="evenodd" stroke="none"/></symbol>
+  <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m8 10 4 4 4-4"/></symbol>
+  <symbol id="icon-feed" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 10h16m-9 0v10"/></symbol>
+  <symbol id="nav-feed" viewBox="0 0 24 24"><rect x="2.8" y="4.8" width="18.4" height="14.4" rx="4" fill="currentColor" fill-opacity=".12"/><path d="M10 8.6 15.4 12 10 15.4Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="icon-posts" viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="16" rx="2"/><path d="M9 9h6m-6 4h6"/></symbol>
+  <symbol id="nav-posts" viewBox="0 0 24 24"><path d="M6 3h8l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z" fill="currentColor" fill-opacity=".12"/><path d="M14 3v5h5M8 12h7M8 16h7"/></symbol>
+  <symbol id="icon-review" viewBox="0 0 24 24"><path d="m12 3 7 3v6c0 4-4 7-7 9-3-2-7-5-7-9V6zM9 12l2 2 4-4"/></symbol>
+  <symbol id="nav-review" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 4.4-4 7.3-8 9-4-1.7-8-4.6-8-9V6Z" fill="currentColor" fill-opacity=".16"/><path d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="icon-settings" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.4"/><circle cx="15" cy="17" r="2.4"/></symbol>
+  <symbol id="nav-admin" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/><rect x="7" y="3.5" width="4" height="5" rx="1.5" fill="#b7d4ee"/><rect x="14" y="9.5" width="4" height="5" rx="1.5" fill="#b7d4ee"/><rect x="6" y="15.5" width="4" height="5" rx="1.5" fill="#b7d4ee"/></symbol>
+  <symbol id="icon-inbox" viewBox="0 0 24 24"><path d="M3 13 7 5h10l4 8v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1zm0 0h5l2 2h4l2-2h5"/></symbol>
+  <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="icon-reply56" viewBox="0 0 24 24"><path d="m10 5-7 6 7 6v-4h4a6 6 0 0 1 6 6v-2a8 8 0 0 0-8-8h-2Z"/></symbol>
+  <symbol id="icon-trash56" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5"/></symbol>
+  <symbol id="icon-mute56" viewBox="0 0 24 24"><path d="m4 4 16 16M11 5 7 9H4v6h3l4 4v-8m3-4a6 6 0 0 1 5 7"/></symbol>
+  <symbol id="icon-ban56" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="icon-hide56" viewBox="0 0 24 24"><path d="M3 3l18 18M10 5c6-1 10 4 11 7a19 19 0 0 1-3 4M6 6a17 17 0 0 0-4 6c3 5 7 8 13 6M10 10a3 3 0 0 0 4 4"/></symbol>
+  <symbol id="icon-smile56" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14a4 4 0 0 0 8 0M9 9h.01M15 9h.01" stroke-width="2.1"/></symbol><symbol id="icon-edit56" viewBox="0 0 24 24"><path d="m15 5 4 4M4 20l5-1 12-12-4-4L5 15Z"/></symbol><symbol id="icon-check55" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
+  <symbol id="icon-minus55" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="icon-expand55" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+  <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4 4"/></symbol>
+  <symbol id="icon-cut" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="3"/><path d="M8 4.5v15m8-15v15M3 9h5m8 0h5M3 15h5m8 0h5"/></symbol>
+  <symbol id="icon-clip" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></symbol>
+  <symbol id="icon-meme" viewBox="0 0 24 24"><path d="M6 10a2 2 0 0 1 4 0m4 0a2 2 0 0 1 4 0m-10 4c1 3 5 4 8 0"/><path d="M2.5 13h2m15 0h2"/><circle cx="12" cy="12" r="9"/></symbol>
+  <symbol id="icon-idea" viewBox="0 0 24 24"><path d="M9 18h6m-5 3h4m-6-6c0-1.6-2-2.7-2-5a6 6 0 0 1 12 0c0 2.3-2 3.4-2 5"/></symbol>
+  <symbol id="nav-idea" viewBox="0 0 24 24"><path d="M8.8 16c0-2-3.3-3.4-3.3-7a6.5 6.5 0 0 1 13 0c0 3.6-3.3 5-3.3 7Z" fill="currentColor" fill-opacity=".16"/><path d="M9 19h6M10.5 22h3M12 16v-5l-2-2m2 2 2-2"/></symbol>
+  <symbol id="icon-comment" viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-8 8 9 9 0 0 1-3.5-.7L4 20l1.2-4.2A8 8 0 1 1 20 11.5Z"/></symbol>
+  <symbol id="icon-pin" viewBox="0 0 24 24"><path d="m15 4 5 5-4 1-3 4v3l-2 2-6-6 2-2h3l4-3zM9 15l-5 5"/></symbol>
+  <symbol id="nav-pin" viewBox="0 0 24 24"><path d="m14 3 7 7-4 1-4 4v3l-2 2-7-7 2-2h3l4-4Z" fill="currentColor" fill-opacity=".16"/><path d="m7.5 16.5-5 5"/></symbol>
+  <symbol id="icon-like" viewBox="0 0 24 24"><path d="M7 10v10H3V10h4Zm0 0 5-7c2 0 3 1.5 2.5 3.5L14 9h5a2 2 0 0 1 2 2.5l-2 7a2 2 0 0 1-2 1.5H7"/></symbol>
+  <symbol id="icon-dislike" viewBox="0 0 24 24"><path d="M7 14V4H3v10h4Zm0 0 5 7c2 0 3-1.5 2.5-3.5L14 15h5a2 2 0 0 0 2-2.5l-2-7A2 2 0 0 0 17 4H7"/></symbol>
+  <symbol id="icon-send" viewBox="0 0 24 24"><path d="m21 3-7.5 18-3.9-6.6L3 10.5 21 3Z"/><path d="m10 14 5.8-5.8"/></symbol>
+  <symbol id="icon-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></symbol>
+  <symbol id="icon-seen" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="icon-flag" viewBox="0 0 24 24"><path d="M5 21V4h13l-3 5 3 5H5"/></symbol>
+  <symbol id="icon-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10H3zM9 20v-7h6v7"/></symbol>
+  <symbol id="icon-twitch" viewBox="0 0 24 24"><path d="M5 3h16v12l-5 5h-5l-3 3v-3H5zM10 7v6m6-6v6"/></symbol>
+  <symbol id="icon-youtube" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/></symbol>
+  <symbol id="icon-telegram" viewBox="0 0 24 24"><path d="m3 10 18-7-4 18-6-5-3 3v-6l9-7-10 6z"/></symbol>
+  <symbol id="icon-discord" viewBox="0 0 24 24"><path d="M7 5 4 6c-2 4-2 8-1 12l5 2 2-3m7-12 3 1c2 4 2 8 1 12l-5 2-2-3M7 5l2 3h6l2-3M7 16c3 2 7 2 10 0"/><circle cx="8.5" cy="12.5" r="1" fill="currentColor"/><circle cx="15.5" cy="12.5" r="1" fill="currentColor"/></symbol>
+  <symbol id="icon-vk" viewBox="0 0 24 24"><path d="M3 7c1 7 5 12 11 12v-5c2 0 4 3 5 5h3c-1-3-3-5-5-7 2-2 4-4 4-5h-4c-1 3-2 5-3 5V7h-3v7c-3-1-4-4-5-7z"/></symbol>
+  <symbol id="icon-tiktok" viewBox="0 0 24 24"><path d="M14 3v13a5 5 0 1 1-5-5h1M14 3c1 4 3 6 7 6"/></symbol>
+  <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20 5c-3-3-6-1-8 1-2-2-5-4-8-1s-1 7 1 9l7 7 7-7c2-2 4-6 1-9Z"/></symbol>
+  <symbol id="icon-link" viewBox="0 0 24 24"><path d="m10 8 3-3a4 4 0 0 1 6 6l-3 3M14 16l-3 3a4 4 0 0 1-6-6l3-3m1 5 6-6"/></symbol>
+  <symbol id="icon-login66" viewBox="0 0 24 24"><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4M3 12h12m-5-5 5 5-5 5"/></symbol>
+  <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></symbol>
+  <symbol id="icon-external" viewBox="0 0 24 24"><path d="M13 5h6v6m0-6-8 8m7 0v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+</svg>
+<header class="header liquid-glass"><span class="liquid-glass__refraction" aria-hidden="true"></span><span class="scroll-progress" aria-hidden="true"></span>
+  <a class="logo" href="./" aria-label="ЮкаДроп — главная"><img class="wordmark" src="./yuukadrop-logo.svg?v=drop60" width="202" height="50" alt="ЮкаДроп" fetchpriority="high"></a>
+  <form id="search-form" role="search" novalidate>
+  <button type="submit" class="search-submit" aria-label="Найти"><svg class="ui-icon" aria-hidden="true"><use href="#icon-search"/></svg></button>
+  <input type="search" maxlength="120" id="search" aria-label="Поиск в предложке" placeholder="Поиск" autocomplete="off" spellcheck="false">
+  <span class="search-energy" aria-hidden="true"></span><button type="button" id="search-clear" aria-label="Очистить поиск" title="Очистить поиск" disabled tabindex="-1"><svg class="ui-icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+</form>
+  <div class="account">
+          <button id="new-post" type="button" class="primary"><svg class="ui-icon" aria-hidden="true"><use href="#icon-plus"/></svg><span>Отправить</span></button>
+    <button id="settings" type="button" class="icon" aria-label="Настройки оформления"><svg class="ui-icon" aria-hidden="true"><use href="#icon-settings"/></svg></button>
+    <button id="notices" type="button" class="icon notice-trigger" aria-label="Уведомления" hidden><svg class="ui-icon" aria-hidden="true"><use href="#icon-bell"/></svg><span id="notice-count" hidden></span></button>
+    <button id="profile" type="button"><img id="avatar" alt="" hidden><span id="avatar-text">Войти</span></button>
+  </div>
+</header>
+<main>
+  <div class="workspace">
+    <aside class="side">  <nav id="views" aria-label="Разделы">
+    <button type="button" data-view="feed" aria-current="page"><svg class="ui-icon" aria-hidden="true"><use href="#nav-feed"/></svg>Видео</button>
+    <button type="button" data-view="fanart"><svg class="ui-icon" aria-hidden="true"><use href="#nav-fanart"/></svg>Творчество</button>
+
+    <button type="button" data-view="game"><svg class="ui-icon" aria-hidden="true"><use href="#nav-game"/></svg>Игры</button>
+    <button type="button" data-view="idea"><svg class="ui-icon" aria-hidden="true"><use href="#nav-idea"/></svg>Идеи</button>
+    <button type="button" data-view="cut"><svg class="ui-icon" aria-hidden="true"><use href="#icon-cut"/></svg>Нарезки</button>
+    <button type="button" data-view="saved"><svg class="ui-icon" aria-hidden="true"><use href="#nav-pin"/></svg>Закреплённые</button>
+    <button type="button" data-view="mine"><svg class="ui-icon" aria-hidden="true"><use href="#nav-posts"/></svg>Мои посты</button>
+    <button type="button" data-view="admin" hidden><svg class="ui-icon" aria-hidden="true"><use href="#nav-admin"/></svg>Админ-панель</button>
+    <button type="button" data-view="queue" hidden><svg class="ui-icon" aria-hidden="true"><use href="#nav-review"/></svg>Модерация<img class="moderation-emote" src="https://eblo.id/emotes/01F79KXFER00090ET1PYVKP4NC/2x.webp" alt="" aria-hidden="true" width="23" height="23" decoding="async" referrerpolicy="no-referrer"></button>
+  </nav>
+
+      <div id="board-management" hidden><div class="side-heading"><h2>Управление</h2><button id="new-board" class="icon" type="button" aria-label="Создать предложку" title="Создать предложку" hidden><svg class="ui-icon" aria-hidden="true"><use href="#icon-plus"/></svg></button></div>
+      <div id="boards" aria-label="Выбор предложки"></div>
+      <p id="board-error" class="muted" role="status"></p>
+      </div>
+    </aside>
+    <section class="content" aria-labelledby="board-name">
+      <section id="material-page" class="material-page" aria-label="Публикация" hidden></section>
+      <div class="section-heading glass-heading">
+        <div><h2 id="board-name" tabindex="-1">Видео</h2><p id="board-description" class="muted">Видео, которые предложили для стрима.</p></div>
+        <div class="section-actions"><button id="toggle-board" type="button" hidden></button></div>
+      </div>
+      <div id="queue-states" class="admin-tabs" hidden aria-label="Статусы материалов"><button type="button" data-state="pending" aria-pressed="true">На проверке</button><button type="button" data-state="published" aria-pressed="false">Опубликованы</button><button type="button" data-state="rejected" aria-pressed="false">Отклонены</button><button type="button" data-state="all" aria-pressed="false">Все</button></div>
+      <div id="toolbar" class="toolbar" hidden>
+        <div id="filters" aria-label="Фильтры"></div>
+        <div class="sort-control" id="sort-control"><button id="sort-trigger" class="liquid-glass" type="button" aria-expanded="false" aria-controls="sort-menu"><span class="liquid-glass__refraction" aria-hidden="true"></span><span id="sort-label">Сначала новые</span><svg class="ui-icon" aria-hidden="true"><use href="#icon-chevron"/></svg></button><div id="sort-menu" class="sort-menu" role="group" aria-label="Сортировка" hidden><button type="button" data-sort="recent" aria-pressed="true">Сначала новые</button><button type="button" data-sort="popular" aria-pressed="false">Сначала популярные</button><button type="button" data-sort="likes" aria-pressed="false" hidden>По лайкам</button><button type="button" data-sort="oldest" aria-pressed="false">Сначала старые</button></div></div>
+      </div>
+      <p id="status" class="muted" role="status"></p>
+      <div id="feed" class="feed" aria-live="polite"></div>
+      <button id="more" type="button" hidden>Показать ещё</button>
+      <footer class="site-footer">
+        <span class="footer-credit">ЮкаДроп · YuukaSan_</span>
+        <nav class="footer-links" aria-label="Помощь и ссылки">
+          <button id="faq" type="button"><span class="faq-mark"><svg class="ui-icon faq-fallback" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a2.9 2.9 0 1 1 4.1 2.6c-.9.5-1.2 1-1.2 2M12 17h.01"/></svg><img id="faq-emote" data-src="https://eblo.id/emotes/01JHJXBZBF73C6N92MC66FCKFK/2x.webp" width="24" height="24" alt="" hidden></span>FAQ</button>
+          <button id="rules" type="button">Правила отправки</button>
+          </nav><nav class="footer-socials" aria-label="Ссылки Юки"><a class="footer-social social-twitch" href="https://www.twitch.tv/yuukasan_" target="_blank" rel="noopener noreferrer" aria-label="Twitch" title="Twitch"><svg class="footer-brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg></a><a class="footer-social social-telegram" href="https://t.me/yuukasankotiki" target="_blank" rel="noopener noreferrer" aria-label="Telegram-канал" title="Telegram-канал"><svg class="footer-brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a><a class="footer-social social-bot" href="https://t.me/yuukadrop_bot" target="_blank" rel="noopener noreferrer" aria-label="Telegram-бот ЮкаДроп" title="Telegram-бот ЮкаДроп"><img src="./yuuka-bot.webp" width="24" height="24" alt=""></a><a class="footer-social social-youtube" href="https://www.youtube.com/@_yuukasan" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg class="footer-brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a class="footer-social social-website" href="https://yuukasan.carrd.co/" target="_blank" rel="noopener noreferrer" aria-label="Сайт Юки" title="Сайт Юки"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/></svg></a>
+        </nav>
+      </footer>
+    </section>
+  </div>
+</main>
+<dialog id="dialog" aria-labelledby="dialog-title">
+  <button id="close" type="button" class="icon" aria-label="Закрыть"><svg class="ui-icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+  <div id="dialog-body"></div>
+</dialog>
+<div id="toast" role="status"></div>
+<template id="faq-form">
+  <div class="faq-list">
+    <details><summary>Как отправить материал?<svg class="ui-icon"><use href="#icon-chevron"/></svg></summary><p>Выбери нужный раздел, нажми «Отправить материал» и войди через Google. Добавь ссылку, текст или изображение в зависимости от раздела.</p></details>
+    <details><summary>Почему моего поста нет в ленте?<svg class="ui-icon"><use href="#icon-chevron"/></svg></summary><p>Новые материалы сначала проходят модерацию. Статус можно посмотреть в разделе «Мои посты».</p></details>
+    <details><summary>Какие файлы можно загрузить?<svg class="ui-icon"><use href="#icon-chevron"/></svg></summary><p>В творчество можно загружать JPG, PNG, WebP и GIF размером до 5 МБ.</p></details>
+    <details><summary>Как считается популярность?<svg class="ui-icon"><use href="#icon-chevron"/></svg></summary><p>Видео сортируются по количеству просмотров на YouTube, а не по просмотрам внутри ЮкаДропа.</p></details>
+    <details><summary>Где проходит стрим?<svg class="ui-icon"><use href="#icon-chevron"/></svg></summary><p><a href="https://www.twitch.tv/YuukaSan_" target="_blank" rel="noopener noreferrer">Канал YuukaSan_ на Twitch.</a></p></details>
+  </div>
+</template>
+<template id="rules-form">
+  <div class="rules-copy"><p>Отправляй материалы в подходящий раздел и добавляй рабочие ссылки. Не публикуй спам, личные данные других людей, вредоносные ссылки или контент, нарушающий правила Twitch.</p><p>Материалы проверяются перед публикацией. Отправка не гарантирует показ на стриме.</p><a class="post-link" href="https://safety.twitch.tv/s/article/Community-Guidelines" target="_blank" rel="noopener noreferrer">Правила сообщества Twitch <svg class="ui-icon"><use href="#icon-external"/></svg></a></div>
+</template>
+<template id="profile-form">
+  <form class="profile-editor" novalidate>
+    <div class="profile-edit-visual">
+      <div class="profile-banner profile-banner-edit"><img data-preview="banner" alt="" hidden><label class="profile-upload banner-upload"><svg class="ui-icon" aria-hidden="true"><use href="#icon-fanart"/></svg>Обложка<input type="file" name="banner" accept="image/jpeg,image/png,image/webp,image/gif"></label></div>
+      <div class="profile-avatar-edit"><img data-preview="avatar" alt="" hidden><span class="profile-avatar-letter"></span><label class="profile-upload avatar-upload" aria-label="Изменить аватар"><svg class="ui-icon" aria-hidden="true"><use href="#icon-fanart"/></svg><input type="file" name="avatar" accept="image/jpeg,image/png,image/webp,image/gif"></label></div>
+    </div>
+    <div class="profile-media-actions"><button type="button" data-crop-media="avatar" hidden>Кадрировать аватар</button><button type="button" data-crop-media="banner" hidden>Кадрировать обложку</button><button type="button" data-reset-media="avatar">Сбросить аватар</button><button type="button" data-reset-media="banner">Убрать обложку</button></div>
+    <section class="crop-editor" hidden aria-label="Кадрирование изображения">
+<div class="crop-header"><strong class="crop-title"></strong><button type="button" class="crop-cancel">Отмена</button></div>
+<div class="crop-stage"><canvas width="512" height="512" tabindex="0" aria-label="Перетаскивай изображение мышью или стрелками"></canvas></div>
+<div class="crop-controls"><button type="button" class="crop-minus" aria-label="Уменьшить">−</button><input type="range" class="crop-zoom" min="1" max="4" step="0.01" value="1" aria-label="Масштаб"><button type="button" class="crop-plus" aria-label="Увеличить">+</button><output class="crop-percent">100%</output></div>
+<div class="crop-footer"><button type="button" class="crop-reset">По центру</button><button type="button" class="crop-original" hidden>Без кадрирования</button><button type="button" class="primary crop-apply">Применить</button></div>
+<p class="crop-note">Перетащи изображение, чтобы выбрать нужную область.</p></section>
+<div class="profile-fields"><label>Имя<input name="display_name" maxlength="50" required placeholder="Как тебя зовут?"></label>
+    <label>Имя пользователя<span class="username-input"><span>@</span><input name="username" maxlength="25" autocapitalize="none" autocomplete="off" spellcheck="false" placeholder="username" aria-describedby="nick-error"></span><small id="nick-error" class="field-error" hidden></small><small>Буквы, цифры и подчёркивание. От 3 до 24 символов.</small></label></div>
+    <label>О себе<textarea name="bio" maxlength="300" rows="3" placeholder="Расскажи о себе"></textarea><small class="bio-count">0 / 300</small></label>
+    <p class="muted">Профиль публичный. Почта Google скрыта.</p>
+    <p class="error" role="alert"></p><button class="primary" type="submit">Сохранить профиль</button>
+  </form>
+</template>
+<template id="appearance-form"><form class="appearance expanded-settings">
+<div class="settings-intro"><strong>Лента под тебя</strong><p>Настройки действуют сразу и сохраняются в этом браузере.</p></div>
+<fieldset><legend>Цветовая тема</legend><div class="setting-options"><label><input type="radio" name="theme" value="lagoon"><span>Светлая</span></label><label><input type="radio" name="theme" value="night"><span>Ночная лагуна</span></label></div></fieldset>
+<fieldset><legend>Форма карточек</legend><div class="setting-options"><label><input type="radio" name="shape" value="rounded"><span>Скруглённые</span></label><label><input type="radio" name="shape" value="square"><span>Квадратные</span></label></div><p class="setting-note">Меняет углы карточек во всех разделах, не меняя размер или пропорции обложек.</p></fieldset>
+<fieldset><legend>Размер карточек</legend><div class="setting-options"><label><input type="radio" name="density" value="compact"><span>Мелкие</span></label><label><input type="radio" name="density" value="comfortable"><span>Обычные</span></label><label><input type="radio" name="density" value="large"><span>Крупные</span></label></div></fieldset>
+<fieldset><legend>Превью изображений</legend><div class="setting-options"><label><input type="radio" name="fit" value="cover"><span>Заполнить</span></label><label><input type="radio" name="fit" value="contain"><span>Целиком</span></label></div><p class="setting-note">Целиком — полезно для артов: края изображения не обрезаются.</p></fieldset>
+<fieldset><legend>Описание на карточках</legend><div class="setting-options"><label><input type="radio" name="details" value="show"><span>Показывать</span></label><label><input type="radio" name="details" value="hide"><span>Скрывать</span></label></div><p class="setting-note">Полное описание остаётся внутри публикации.</p></fieldset>
+<fieldset><legend>Автор предложки</legend><div class="setting-options"><label><input type="radio" name="submitter" value="show"><span>Показывать</span></label><label><input type="radio" name="submitter" value="hide"><span>Скрывать</span></label></div><p class="setting-note">Название YouTube-канала остаётся видимым.</p></fieldset>
+<fieldset><legend>Начальная сортировка</legend><div class="setting-options"><label><input type="radio" name="sort" value="recent"><span>Новые</span></label><label><input type="radio" name="sort" value="popular"><span>Популярные</span></label><label><input type="radio" name="sort" value="oldest"><span>Старые</span></label></div><p class="setting-note">Популярность по просмотрам YouTube применяется только к видео.</p></fieldset>
+<fieldset><legend>Анимации</legend><div class="setting-options"><label><input type="radio" name="motion" value="full"><span>Полные</span></label><label><input type="radio" name="motion" value="auto"><span>Системные</span></label><label><input type="radio" name="motion" value="reduced"><span>Минимум</span></label></div></fieldset>
+<button type="button" class="settings-reset">Восстановить настройки</button>
+</form></template>
+<template id="post-form">
+  <form class="post-compose58">
+    <input type="hidden" name="category"><label class="url-label"><span>Ссылка</span><input name="url" type="url" maxlength="500" placeholder="https://…"></label>
+    <figure class="video-preview" hidden><img alt="Предпросмотр материала"><figcaption></figcaption></figure>
+    <label class="file-label" hidden>Изображение <small>До 4 фото · JPG, PNG, WebP, GIF · до 5 МБ каждое</small><span class="upload-zone"><svg class="ui-icon" aria-hidden="true"><use href="#icon-fanart"/></svg><span class="upload-copy">Выбрать изображение</span><small>или перетащить сюда</small><input name="attachment" type="file" multiple accept="image/jpeg,image/png,image/webp,image/gif"></span></label>
+    <div class="attachment-preview" hidden>
+      <div class="attachment-image"><img alt="Предпросмотр загруженного изображения"></div>
+      <div class="attachment-info"><div class="attachment-meta"><strong class="attachment-name"></strong><small class="attachment-details"></small></div><button type="button" class="attachment-replace">Заменить</button><button type="button" class="attachment-remove" aria-label="Убрать изображение" title="Убрать изображение"><svg class="ui-icon" aria-hidden="true"><use href="#icon-close"/></svg></button></div>
+    </div>
+    <p class="attachment-error error" role="alert" hidden></p>
+    <label class="manual-title">Заголовок<input name="title" maxlength="100"></label>
+    <label>Описание <small>необязательно</small><textarea name="body" rows="3" maxlength="2000"></textarea><small class="post-body-count">0 / 2000</small></label>
+    <p class="error" role="alert"></p>
+    <button class="primary" type="submit">Отправить на проверку</button>
+  </form>
+</template>
+<template id="board-form">
+  <form novalidate>
+    <label>Название<input name="title" maxlength="70" required></label>
+    <label>Какие посты сюда отправлять?<textarea name="description" maxlength="320" rows="3"></textarea></label>
+    <p class="error" role="alert"></p>
+    <button class="primary" type="submit">Создать предложку</button>
+  </form>
+</template>
+<div id="scene-curtain" aria-hidden="true"></div>
+</body>
+</html>
