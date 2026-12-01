@@ -1,12 +1,12 @@
 
                                                                                      
-:root{--paper:#e2edfa;--white:#f3f8ff;--surface:#dce8f8;--ink:#203d62;--soft-ink:#526d8b;--line:#8aaad04d;--purple:#3d6ba5;--accent-ink:#fff;--lg-scene-background:url("./sky-wallpaper.svg");--lg-filter:url("#liquid-glass-filter");--lg-blur:12px;--lg-saturate:135%;--lg-opacity:.26;--lg-border-opacity:.64;--lg-shadow:0 12px 40px #315d8c22;--lg-edge-red:#fff8;--lg-edge-cyan:#b4e5ff66}
+:root{--paper:#e2edfa;--white:#f3f8ff;--surface:#dce8f8;--ink:#203d62;--soft-ink:#526d8b;--line:#8aaad04d;--purple:#3d6ba5;--accent-ink:#fff;--lg-scene-background:url("../assets/sky-wallpaper.svg");--lg-filter:url("#liquid-glass-filter");--lg-blur:12px;--lg-saturate:135%;--lg-opacity:.26;--lg-border-opacity:.64;--lg-shadow:0 12px 40px #315d8c22;--lg-edge-red:#fff8;--lg-edge-cyan:#b4e5ff66}
 body,body[data-section]{background:#e2edfa}
 .app-ambient{z-index:-1;background:#e2edfa}
-.ambient-base{background:url("./sky-wallpaper.svg") center/cover no-repeat;opacity:.94}
+.ambient-base{background:url("../assets/sky-wallpaper.svg") center/cover no-repeat;opacity:.94}
 .ambient-scroll{background:radial-gradient(ellipse at 82% 25%,#8bcfdbb3,transparent 58%),radial-gradient(ellipse at 18% 80%,#a5a9e4b3,transparent 62%),#d8e6f7;opacity:calc(var(--scroll-tint,0)*.62)}
-.sky-ribbon{position:absolute;inset:-12% -5%;background:url("./sky-wallpaper.svg") center/cover;opacity:.19;filter:blur(20px);pointer-events:none;transform:translateY(calc(var(--scroll-tint,0)*-52px))}
-.sky-wing{position:absolute;background:url("./butterfly.svg") center/contain no-repeat;opacity:.29;pointer-events:none;will-change:transform}
+.sky-ribbon{position:absolute;inset:-12% -5%;background:url("../assets/sky-wallpaper.svg") center/cover;opacity:.19;filter:blur(20px);pointer-events:none;transform:translateY(calc(var(--scroll-tint,0)*-52px))}
+.sky-wing{position:absolute;background:url("../assets/butterfly.svg") center/contain no-repeat;opacity:.29;pointer-events:none;will-change:transform}
 .sky-wing-left{width:125px;height:125px;left:-42px;top:66%;rotate:-27deg;filter:hue-rotate(25deg) blur(.3px)}
 .sky-wing-right{width:145px;height:145px;right:-55px;top:18%;rotate:29deg;filter:hue-rotate(65deg) blur(.4px)}
 .glass-filter-defs{position:absolute;pointer-events:none}
@@ -505,7 +505,7 @@ dialog.viewer55[open]{display:grid}dialog.viewer55::backdrop{background:#0712229
                                                                                                
 .app-ambient{isolation:isolate;contain:strict;background:#e2edfa}
 .app-ambient .ambient-base{display:none}
-.app-ambient .sky-ribbon{position:absolute;inset:-12% -5%;z-index:0;background:linear-gradient(#e2edfa10,#e2edfa10),url("./sky-wallpaper.svg") center/cover no-repeat;opacity:1;filter:none;mix-blend-mode:normal;backface-visibility:hidden;transform:translate3d(0,0,0)}
+.app-ambient .sky-ribbon{position:absolute;inset:-12% -5%;z-index:0;background:linear-gradient(#e2edfa10,#e2edfa10),url("../assets/sky-wallpaper.svg") center/cover no-repeat;opacity:1;filter:none;mix-blend-mode:normal;backface-visibility:hidden;transform:translate3d(0,0,0)}
 .app-ambient .ambient-scroll{z-index:1;opacity:.13;transition:none;animation:none;filter:none;mix-blend-mode:normal}
 .app-ambient .sky-wing{z-index:2;backface-visibility:hidden;filter:none}
 .app-ambient .sky-wing-left{filter:hue-rotate(25deg)}
