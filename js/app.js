@@ -450,7 +450,6 @@ async function openAuthor(post){
   showProfileCard(data||{display_name:post.author_name},{fallbackAvatar:post.author_avatar});
 }
 
-                                                                         
 let usernameGate81=null;
 function cancelUsername81(){if(usernameGate81)usernameGate81.finish(false);}
 function requireUsername81(uid){
@@ -1711,8 +1710,6 @@ renderFilters();
 renderSectionHeading();
 syncHome();
 
-
-                                                                       
 let linkEpoch53=0,liveEpoch53=0,liveChannel53=null,livePoll53=0,liveTimer53=0,liveBusy53=false,livePolling53=false;
 const liveRevisions53=new Map(),livePending53=new Set();
 function routePost53(){const url=new URL(location.href),params=url.searchParams,code=params.get('p')||(customDomain60?url.pathname.match(/^\/([A-Za-z0-9_-]{7})\/?$/)?.[1]:null),id=params.get('post');if(/^[A-Za-z0-9_-]{7}$/.test(code||''))return code;return /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id||'')?id:null;}
@@ -1760,8 +1757,6 @@ async function flushLive53(){
 }
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&db){pollLive53(liveEpoch53);if(livePending53.size&&!liveTimer53)liveTimer53=setTimeout(flushLive53,350);}});
 
-
-                                                                                        
 const motion55=()=>document.documentElement.dataset.motion==='on';
 const effects55=new WeakMap();
 function motionEffect55(node,frames,duration=320){if(!node||!motion55()||!node.animate)return;effects55.get(node)?.cancel();const a=node.animate(frames,{duration,easing:'cubic-bezier(.22,1,.36,1)'});effects55.set(node,a);}
@@ -1805,8 +1800,6 @@ viewer55.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();
 new ResizeObserver(()=>{if(viewer55.open)fitViewer55();}).observe(vStage55);
 function bindViewer55(image,post){if(isVideo80(post.category))return;image.dataset.viewer55='';image.tabIndex=0;image.setAttribute('role','button');image.setAttribute('aria-label','Увеличить изображение');image.addEventListener('click',()=>openViewer55(post,image));image.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openViewer55(post,image);}});}
 
-
-                                                                   
 const emotes56=new Map(),profileCache56=new Map();
 let emoteRequest56=null,emoteLoaded56=0;
 async function loadEmotes56(){

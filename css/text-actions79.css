@@ -1,5 +1,3 @@
-                                                                      
-                                                                                  
 @layer yuukaTextControls79 {
   :root { --yd79-link:#315e8b; --yd79-link-hover:#164c82; --yd79-focus:#386fa5; }
   :root[data-theme=night] { --yd79-link:#b4d8f6; --yd79-link-hover:#eef6ff; --yd79-focus:#a3d8ff; }

@@ -1,4 +1,3 @@
-                                                                                  
 const root=document.documentElement;
 const motion=()=>root.dataset.motion==='on';
 const scrollDialog=document.querySelector('dialog');
@@ -34,7 +33,6 @@ function queueNav(){if(!navFrame)navFrame=requestAnimationFrame(indicator);}
 new MutationObserver(queueNav).observe(nav,{subtree:true,attributes:true,attributeFilter:['aria-current','hidden']});
 if('ResizeObserver'in window)new ResizeObserver(queueNav).observe(nav);document.fonts?.ready.then(queueNav);queueNav();queueTint();
 
-                                                                             
 function attachHover(scope=document){
  const pairs=[['.footer-social,.card-tools button','hvr-float'],['.account .icon','hvr-grow'],['#new-post,.oauth-button,#more','hvr-glow'],['#views button>.ui-icon,#sort-trigger>.ui-icon,.search-submit>.ui-icon','hvr-grow']];
  for(const [selector,cls] of pairs)for(const el of scope.querySelectorAll(selector))el.classList.add(cls);
@@ -42,8 +40,7 @@ function attachHover(scope=document){
 attachHover();new MutationObserver(records=>{for(const r of records)for(const n of r.addedNodes)if(n instanceof Element){attachHover(n);if(n.matches('.card-tools button'))n.classList.add('hvr-float');if(n.matches('.oauth-button'))n.classList.add('hvr-glow');}}).observe(document.body,{childList:true,subtree:true});
 function checkEngine(){root.dataset.motionEngine=window.gsap?'gsap':'native';queueNav();}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',checkEngine,{once:true});else checkEngine();
-                                                                                            
-                                                                                           
+
 const actionable='button:not(:disabled),.footer-social,.logo';
 const activePress=new Map(),pressAnims=new WeakMap();
 function releasePress(el){
@@ -158,8 +155,7 @@ function applyPointer52(clientX,clientY){
  const x=Math.max(-1,Math.min(1,2*(clientX-r.left)/Math.max(1,r.width)-1)),y=Math.max(-1,Math.min(1,2*(clientY-r.top)/Math.max(1,r.height)-1));
  const values=[['--pitch46',(-y*6).toFixed(3)+'deg'],['--yaw46',(x*7).toFixed(3)+'deg'],['--panx46',(-x*.65).toFixed(3)+'%'],['--pany46',(-y*.65).toFixed(3)+'%']];
  for(const [key,value] of values)if(card.style.getPropertyValue(key)!==value)card.style.setProperty(key,value);
-                                                                                
-                                                                              
+
  const w=s.w||r.width,h=s.h||r.height;
  const radius=Math.max(Math.abs(x),Math.abs(y));
  if(radius>.035&&s.points.length){

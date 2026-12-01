@@ -1,4 +1,3 @@
-                                                                      
 :root[data-shape=square] #feed :is(.card,.card-motion-surface,.cover,.card-skeleton,.skeleton-cover),
 :root[data-shape=square] #feed .card :is(.cover img,.cover-fallback),
 :root[data-shape=square] #feed .card:not(.idea-text-card) .cover,

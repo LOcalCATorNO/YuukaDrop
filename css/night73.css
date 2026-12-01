@@ -1,4 +1,3 @@
-                                
 :root[data-theme=night]{color-scheme:dark;--paper:#0a1424;--white:#182b42;--surface:#20364e;--ink:#edf5ff;--soft-ink:#b7c9dc;--line:#718eaa48;--purple:#a0cef4;--accent-ink:#102239;}
 :root[data-theme=night][data-theme=fern]{--purple:#a0cef4;--accent-ink:#102239;}
 :root[data-theme=night][data-theme=amber]{--purple:#a0cef4;--accent-ink:#102239;}
@@ -296,7 +295,6 @@
 :root[data-theme=night] .stream-controls button:focus-visible,:root[data-theme=night] .notice-trigger:focus-visible,:root[data-theme=night] .card-report:focus-visible{outline:2px solid var(--purple);}
 :root[data-theme=night] .profile-banner,:root[data-theme=night] .profile-editor .profile-banner{background:#1f344d;}
 
-                                       
 :root[data-theme=night]{--lg-tint:31 53 78;--lg-shadow:0 22px 70px #070c152e;--lg-edge-red:#b8d7f433;--lg-edge-cyan:#7eb9f040;}
 :root[data-theme=night] .liquid-glass{background:linear-gradient(
     var(--lg-sheen-angle),
@@ -316,7 +314,6 @@
 :root[data-theme=night] .liquid-glass{background:rgb(var(--lg-tint) / 0.78);}
 }
 
-                                 
 :root[data-theme=night]{--paper:#0a1424;--white:#182b42;--surface:#20364e;--ink:#edf5ff;--soft-ink:#b7c9dc;--line:#718eaa48;--purple:#a0cef4;--accent-ink:#102239;}
 :root[data-theme=night] body{background:var(--paper);}
 :root[data-theme=night] .ambient-base{background:radial-gradient(ellipse at 98% 0%,#233b5755,transparent 58%),#142232;}
@@ -442,7 +439,6 @@
 :root[data-theme=night] .oauth-button.oauth-password:hover:not(:disabled){background:#18283c;color:#bed2e8;}
 :root[data-theme=night] .oauth-button.auth-back66{background:transparent;color:var(--ink);border-color:var(--line);}
 
-                                    
 :root[data-theme=night] .hvr-grow{box-shadow:0 0 1px transparent;}
 :root[data-theme=night] .hvr-shrink{box-shadow:0 0 1px transparent;}
 :root[data-theme=night] .hvr-pulse{box-shadow:0 0 1px transparent;}
@@ -625,7 +621,6 @@
 :root[data-theme=night] .hvr-curl-bottom-left{box-shadow:0 0 1px transparent;}
 :root[data-theme=night] .hvr-curl-bottom-left:before{background:#162537;background:linear-gradient(45deg,#162537 45%,#233b58 50%,#1e324a 56%,#162537 80%);box-shadow:1px -1px 1px #070c154d;}
 
-                                         
 :root[data-theme=night] .dot-elastic{background-color:#20354f;color:#d8dff1;}
 :root[data-theme=night] .dot-elastic::before{background-color:#20354f;color:#d8dff1;}
 :root[data-theme=night] .dot-elastic::after{background-color:#20354f;color:#d8dff1;}
@@ -671,7 +666,6 @@
 :root[data-theme=night] .dot-shuttle{background-color:#0f1924;color:transparent;filter:blur(2px);}
 :root[data-theme=night] .dot-shuttle::before,:root[data-theme=night] .dot-shuttle::after{background-color:#0f1924;color:transparent;filter:blur(2px);}
 
-                                
 :root[data-theme=night]{--paper:#0a1424;--white:#182b42;--surface:#20364e;--ink:#edf5ff;--soft-ink:#b7c9dc;--line:#718eaa48;--purple:#a0cef4;--accent-ink:#102239;--lg-scene-background:url('../assets/night72.webp');--lg-shadow:0 12px 40px #070c151a;--lg-edge-red:#b8d7f433;--lg-edge-cyan:#7eb9f040;}
 :root[data-theme=night] body,:root[data-theme=night] body[data-section]{background:#18293d;}
 :root[data-theme=night] .app-ambient{background:#18293d;}
@@ -930,8 +924,6 @@
 :root[data-theme=night] #material-page .material-identity .author-link:hover:not(:disabled),:root[data-theme=night] #material-page .comment-head .author-link:hover:not(:disabled),:root[data-theme=night] .card .byline .author-link:hover:not(:disabled){background:transparent;color:#c1d6e9;box-shadow:none;}
 :root[data-theme=night] #material-page .material-identity .author-link:active:not(:disabled),:root[data-theme=night] #material-page .comment-head .author-link:active:not(:disabled),:root[data-theme=night] .card .byline .author-link:active:not(:disabled){background:transparent;color:#bbd0e7;box-shadow:none;}
 
-                                                            
-                                                                      
 main{width:100%;max-width:none!important;margin:0!important;padding-inline:clamp(12px,1.25vw,24px)}
 .workspace{width:100%;min-width:0;max-width:none;align-items:start;margin:0;grid-template-columns:198px minmax(0,1fr);gap:22px}
 .workspace>.side{min-width:0;justify-self:stretch}.workspace>.content{min-width:0;max-width:100%;width:100%}
@@ -994,9 +986,6 @@ main{width:100%;max-width:none!important;margin:0!important;padding-inline:clamp
 :root[data-theme=night] :focus-visible{outline-color:#a3d8ff}
 @media(prefers-reduced-motion:reduce){.app-ambient .sky-ribbon,.app-ambient .sky-wing{transition:none!important;animation:none!important}}
 
-
-                                                            
-                                                                               
 :root[data-theme=night]{--paper:#0b1528;--white:#182a43;--surface:#223c59;--ink:#eef5ff;--soft-ink:#afc5dd;--line:#7398bd40;--purple:#9bd5ff;--accent-ink:#102740;--field-bg:#13243a;--field-border:#607f9e;--field-hover:#91bce4;--field-focus:#a6d9ff;--lg-scene-background:url('../assets/deep-water71.svg')}
 :root[data-theme=night] .app-ambient{background:#0b1528}
 :root[data-theme=night] .app-ambient .sky-ribbon{inset:-5%;background:url('../assets/deep-water71.svg') center/cover no-repeat;opacity:1;filter:none}
@@ -1049,9 +1038,6 @@ main{width:100%;max-width:none!important;margin:0!important;padding-inline:clamp
 @media(max-width:650px){:root[data-theme=night] #feed .card > .card-motion-surface{border-radius:13px}:root[data-theme=night] #feed .card .card-body{padding:9px 10px}}
 @media(prefers-reduced-motion:reduce){:root[data-theme=night] #feed .card > .card-motion-surface{transition:none}}
 
-
-                                                            
-                                                                               
 :root[data-theme=night]{--paper:#081528;--lg-scene-background:url('../assets/night72.webp')}
 :root[data-theme=night] body,:root[data-theme=night] body[data-section]{background:#081528}
 :root[data-theme=night] .app-ambient{background:#081528}
@@ -1104,8 +1090,6 @@ main{width:100%;max-width:none!important;margin:0!important;padding-inline:clamp
 :root[data-theme=night] #dialog .rules-copy a{color:#a6d0f4}
 @media(max-width:650px){#feed>.empty{min-height:235px;padding:25px 12px}.site-footer .footer-links{gap:12px}:root[data-theme=night] .app-ambient .sky-wing{width:65px;height:65px;opacity:.16}}
 
-
-                                                                                     
 :root[data-theme=night]{color-scheme:dark;--paper:#0a1424;--white:#182b42;--surface:#20364e;--ink:#edf5ff;--soft-ink:#b7c9dc;--line:#718eaa48;--purple:#a0cef4;--accent-ink:#102239;--field-bg:#112338;--field-border:#55748f;--field-hover:#739cc0;--field-focus:#9bc7ed;--lg-scene-background:url('../assets/night72.webp');--n73-panel:#182b42;--n73-sub:#20364e;--n73-field:#12243a;--n73-hover:#2a4560;--n73-line:#6687a54d;--n73-text:#edf5ff;--n73-muted:#b7c9dc;--n73-link:#a7d2f3}
 :root[data-theme=night] body,:root[data-theme=night] body[data-section]{background:#081528;color:var(--ink)}
 :root[data-theme=night] .app-ambient .sky-ribbon{background:url('../assets/night72.webp') center/cover no-repeat!important;opacity:1;transform:none!important;inset:0}
@@ -1167,9 +1151,6 @@ main{width:100%;max-width:none!important;margin:0!important;padding-inline:clamp
 :root[data-theme=night] :is(.error,.link-validation,.admin-blocked){color:#f3a5b1!important}
 :root[data-theme=night] :focus-visible{outline-color:#a3d8ff}
 
-
-                                                                   
-                                                                                
 :root[data-theme=night] .header #new-post {
   background: #9dcaf0 !important;
   color: #10243a !important;
@@ -1210,8 +1191,6 @@ main{width:100%;max-width:none!important;margin:0!important;padding-inline:clamp
   :root[data-theme=night] .header #new-post {transition:none !important;}
 }
 
-
-                                                                             
 :root[data-theme=night] .header .account #notices.notice-trigger {
   overflow: visible !important;
 }
